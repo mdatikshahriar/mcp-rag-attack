@@ -7,7 +7,7 @@
     "@stomp/stompjs": "^7.2.0",
     "nodemon": "^3.1.10",
     "sockjs-client": "^1.6.1",
-    "ws": "^8.18.3"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
